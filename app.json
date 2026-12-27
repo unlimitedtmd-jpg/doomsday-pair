@@ -1,33 +1,22 @@
 {
-    "name": "AVERNGES-V1",
-    "description": "Avernges  web bot",
-    "logo": "https://raw.githubusercontent.com/unlimitedtmd-jpg/Avernges-Tmb/main/Avernges-img/IMG_3047.png",
-    "repository": "https://github.com/unlimitedtmd-jpg/Avernges-Tmb",
-    "keywords": [
-        "atlasminibot",
-        "MiniBot"
-    ],
-    "success_url": "/",
-    "buildpacks": [
-        {
-            "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest"
-        }
-    ],
-    "addons": [
-        {
-            "plan": "heroku-postgresql",
-            "as": "DATABASE"
-        }
-    ],
-    "env": {
-        "PORT": {
-            "description": "Port for web app.4000,5000,3000... any!",
-            "value": "3000",
-            "required": false
-        },
-        "DATABASE_URL": {
-            "description": "PostgreSQL database URL (auto-configured by Heroku Postgres)",
-            "required": false
-        }
-    }
+    "name": "Zero-MD Pairing",
+    "description": "Zero-Md WA bot, Created by frediezra",
+    "logo": "https://raw.githubusercontent.com/darkheart255/Music-Clips-Collection/main/images/zero.png",
+    "repository": "https://github.com/unlimitedtmd-jpg/doomsday-pair",
+    "keywords": ["Nvm"],
+    "success_url": "/", 
+    "buildpacks": [{ "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest" } ],
+    "env": {      
+      "PORT": {
+        "description": "Port for web app.4000,5000,3000... any!",
+        "value": "5000",
+        "required": false 
+      },
+      "MESSAGE": {
+        "description": "set session id conformation message",
+        "value": "",
+        "required": false 
+      }
+    }   
+
 }
