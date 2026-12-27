@@ -6,7 +6,7 @@
   </marquee>
 
   <!-- Picha ya Bot -->
-  <a href="https://github.com/unlimitedtmd-jpg/Avernges-Tmb">
+  <a href="https://github.com/unlimitedtmd-jpg/doomsday-pair">
     <img src="https://raw.githubusercontent.com/unlimitedtmd-jpg/Avernges-Tmb/main/Avernges-img/IMG_3047.png" alt="AVENGERS-TMB BOT" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);">
   </a>
 
@@ -32,7 +32,7 @@
 
   <!-- Button Kubwa ya Blue ya Deploy na Create Account -->
   <p>
-    <a href="https://heroku.com/deploy?template=https://github.com/unlimitedtmd-jpg/Avernges-Tmb">
+    <a href="https://heroku.com/deploy?template=https://github.com/unlimitedtmd-jpg/doomsday-pair">
       <img src="https://img.shields.io/badge/DEPLOY%20TO%20HEROKU-007BFF?style=for-the-badge&logo=heroku&logoColor=white" alt="Deploy to Heroku" height="50">
     </a>
   </p>
