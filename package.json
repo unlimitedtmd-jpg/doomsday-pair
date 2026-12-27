@@ -1,35 +1,31 @@
 {
-  "name": "Avernges,min-bot",
+  "name": "avernges-min-bot",
   "version": "1.0.0",
   "description": "WhatsApp Bot with Multi-Language Support",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "postinstall": "mkdir -p session commands logs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check index.js"
   },
   "dependencies": {
     "@octokit/rest": "^20.0.2",
     "@vitalets/google-translate-api": "^9.2.0",
-    "@whiskeysockets/baileys": "^v7.0.0-rc.9",
-    "@whiskeysockets/baileys": "npm:toxic-baileys@latest",
+    "@whiskeysockets/baileys": "npm:toxic-baileys@1.9.9",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "axios": "^1.6.0",
     "body-parser": "^1.20.2",
     "cheerio": "1.1.0",
-    "child_process": "^1.0.2",
     "denethdev-ytmp3": "1.0.3",
     "express": "^4.18.2",
     "ffmpeg": "^0.0.4",
     "file-type": "21.0.0",
     "form-data": "^4.0.0",
-    "fs": "0.0.1-security",
     "fs-extra": "^11.2.0",
     "google-tts-api": "^2.0.2",
     "jimp": "^1.6.1",
     "moment-timezone": "^0.6.0",
     "node-fetch": "3.3.2",
-    "path": "^0.12.7",
     "pino": "^9.7.0",
     "pm2": "^5.3.0",
     "qrcode": "^1.5.3",
@@ -45,7 +41,7 @@
     "whatsapp",
     "bot",
     "multi-device",
-    "baileys",r
+    "baileys",
     "averngesmin",
     "translation",
     "multi-language"
