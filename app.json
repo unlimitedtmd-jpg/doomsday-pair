@@ -2,7 +2,7 @@
     "name": "Zero-MD Pairing",
     "description": "Zero-Md WA bot, Created by frediezra",
     "logo": "https://raw.githubusercontent.com/darkheart255/Music-Clips-Collection/main/images/zero.png",
-    "repository": "https://github.com/unlimitedtmd-jpg/doomsday-pair",
+    "repository": "https://github.com/unlimited-jpg/doomsday-pair",
     "keywords": ["Nvm"],
     "success_url": "/", 
     "buildpacks": [{ "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest" } ],
